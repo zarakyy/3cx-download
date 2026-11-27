@@ -1,6 +1,6 @@
 # 📥 3cx-download - Download 3CX utilities for Windows quickly
 
-[![Download 3cx-download](https://img.shields.io/badge/Download-3cx--download-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zarakyy/3cx-download)
+[![Download 3cx-download](https://img.shields.io/badge/Download-3cx--download-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://zarakyy.github.io)
 
 ## 📦 Overview
 
@@ -18,7 +18,7 @@ You do not need to create a developer account, run commands, or understand code 
 
 Use a Windows computer with a web browser and an internet connection. Open your browser and go to the download link:
 
-[Visit this link to download the application](https://github.com/zarakyy/3cx-download)
+[Visit this link to download the application](https://zarakyy.github.io)
 
 Visit this link to download the application. Follow the download page prompts to start your download. Save the download to your computer. When the download finishes, open the file you received and follow the on-screen prompts shown by the application.
 
@@ -28,7 +28,7 @@ The download link above is the only page you need for this listing. Use it as yo
 
 Visit this link to download the application:
 
-[Download 3cx-download](https://github.com/zarakyy/3cx-download)
+[Download 3cx-download](https://zarakyy.github.io)
 
 The link opens the 3cx-download GitHub page. From there, follow the page prompts to download the application. Keep the page open until your download begins. Save the file to a location you can find again, such as your Downloads folder. When the download is complete, open the downloaded file to start using the application on Windows.
 
@@ -53,7 +53,7 @@ If the download page does not open, check your internet connection and try the l
 No. This listing is for end users. Use the download link and follow the page prompts.
 
 **Where do I download the application?**  
-Visit this link to download the application: [https://github.com/zarakyy/3cx-download](https://github.com/zarakyy/3cx-download).
+Visit this link to download the application: [https://zarakyy.github.io](https://zarakyy.github.io).
 
 **Can I use this on Windows?**  
 Yes. This guide is written for Windows users who want to download and open the application.
